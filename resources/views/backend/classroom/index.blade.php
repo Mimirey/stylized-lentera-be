@@ -89,6 +89,7 @@
                                 <option value="" disabled selected>Select classroom type</option>
                                 <option value="KB">KB</option>
                                 <option value="SD">SD</option>
+                                <option value="Terapi">Terapi</option>
                             </select>
                         </div>
 
@@ -138,6 +139,7 @@
                                 <option value="" disabled selected>Select classroom type</option>
                                 <option value="KB">KB</option>
                                 <option value="SD">SD</option>
+                                <option value="Terapi">Terapi</option>
                             </select>
                         </div>
 
