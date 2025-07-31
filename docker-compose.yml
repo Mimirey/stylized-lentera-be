@@ -1,0 +1,22 @@
+services:
+    lentera:
+        env_file: ".env"
+        build:
+            context: .
+            dockerfile: Dockerfile
+        image: lentera-be
+        volumes:
+            - .:/app
+        command:
+            ["php", "artisan", "octane:start", "--host=0.0.0.0", "--port=8080"]
+        restart: unless-stopped
+        working_dir: /app
+        ports:
+            - 8002:8080
+        networks:
+            - lentera
+
+networks:
+    lentera:
+        name: lentera
+        external: true
