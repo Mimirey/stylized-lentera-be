@@ -600,7 +600,7 @@
                 url: "{{ url('/api/student-report/') }}"+ '/'+id,
                 method: 'GET',
                 headers: {
-                    'Talentaku-token': USER_TOKEN
+                    'Lentera-token': USER_TOKEN
                 },
                 success: function(response) {
                     if (response.STATUS === 'SUCCESS') {

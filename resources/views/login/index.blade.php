@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -46,140 +47,149 @@
         }
     </style>
 </head>
+
 <body>
 
-<!-- Progress bar container, moved to the top of the page -->
-<div class="progress-bar-container d-none" id="progressBar">
-    <div class="progress-bar" id="progress"></div>
-</div>
-
-<div class="login-container">
-    <div class="text-center mb-4">
-        <img src="{{URL::asset('storage/uploads/images/logo-talentaku.png')}}" alt="Logo Perusahaan" class="login-logo">
+    <!-- Progress bar container, moved to the top of the page -->
+    <div class="progress-bar-container d-none" id="progressBar">
+        <div class="progress-bar" id="progress"></div>
     </div>
-    <h2 class="text-center mb-4">Login</h2>
-    <form id="loginForm">
-        @csrf
 
-        <!-- Username input -->
-        <div class="mb-3">
-            <label for="username" class="form-label">Username</label>
-            <input type="text" class="form-control" id="username" name="username" required placeholder="Enter your username">
+    <div class="login-container">
+        <div class="text-center mb-4">
+            <img src="{{ URL::asset('storage/default/logo-lentera.png') }}" alt="Logo Perusahaan" class="login-logo">
         </div>
+        <h2 class="text-center mb-4">Login</h2>
+        <form id="loginForm">
+            @csrf
 
-        <!-- Password input -->
-        <div class="mb-3">
-            <label for="password" class="form-label">Password</label>
-            <input type="password" class="form-control" id="password" name="password" required placeholder="Enter your password">
-        </div>
-        <input type="hidden" name="flagCreateSession" value="Y">
+            <!-- Username input -->
+            <div class="mb-3">
+                <label for="username" class="form-label">Username</label>
+                <input type="text" class="form-control" id="username" name="username" required
+                    placeholder="Enter your username">
+            </div>
 
-        <!-- Submit Button -->
-        <button type="submit" class="btn btn-primary w-100">Login</button>
-    </form>
-</div>
+            <!-- Password input -->
+            <div class="mb-3">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" name="password" required
+                    placeholder="Enter your password">
+            </div>
+            <input type="hidden" name="flagCreateSession" value="Y">
 
-<!-- Bootstrap JS and dependencies -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-<!-- SweetAlert2 JS for custom alerts -->
-<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.4.24/dist/sweetalert2.min.js"></script>
-<!-- jQuery -->
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-primary w-100">Login</button>
+        </form>
+    </div>
 
-<script>
-    $(document).ready(function () {
-        $('#loginForm').on('submit', function (e) {
-            e.preventDefault();
+    <!-- Bootstrap JS and dependencies -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- SweetAlert2 JS for custom alerts -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.4.24/dist/sweetalert2.min.js"></script>
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
-            // Show the progress bar
-            $('#progressBar').removeClass('d-none');
-            $('#progress').css('width', '0%'); // Reset progress bar
+    <script>
+        $(document).ready(function() {
+            $('#loginForm').on('submit', function(e) {
+                e.preventDefault();
 
-            // Simulate smooth progress bar animation
-            let progress = 0;
-            const interval = setInterval(function () {
-                if (progress >= 100) {
-                    clearInterval(interval);
-                } else {
-                    progress += 5; // Increase progress by 5 each interval
-                    $('#progress').css('width', progress + '%');
-                }
-            }, 100); // Interval is 100ms for a smooth experience
+                // Show the progress bar
+                $('#progressBar').removeClass('d-none');
+                $('#progress').css('width', '0%'); // Reset progress bar
 
-            var id = $("#username").val();
-            var password = $("#password").val();
+                // Simulate smooth progress bar animation
+                let progress = 0;
+                const interval = setInterval(function() {
+                    if (progress >= 100) {
+                        clearInterval(interval);
+                    } else {
+                        progress += 5; // Increase progress by 5 each interval
+                        $('#progress').css('width', progress + '%');
+                    }
+                }, 100); // Interval is 100ms for a smooth experience
 
-            // AJAX request to login API
-            $.ajax({
-                type  : "GET",
-                url   : "{{ url('token') }}",
-                data  : "",
-                xhrFields: { withCredentials: true }, // Menambahkan pengiriman cookie
-                success : function(data) {
-                    if(data["STATUS"] == "SUCCESS") {
-                        var token = data["PAYLOAD"];
-                        $.ajax({
-                            type  : "POST",
-                            url   : "{{ url('backend/auth/login/') }}",
-                            data  : {
-                                "U_NAME" : id,
-                                "U_PASSWORD" : password,
-                                "_token": token,
-                                flagCreateSession: true,
-                                'admin': true
-                            },
-                            xhrFields: { withCredentials: true },
-                            success : function(data) {
-                                if(data["STATUS"] == "SUCCESS") {
-                                    clearInterval(interval);
-                                    $('#progress').css('width', '100%');
-                                    window.setTimeout(function() {
-                                        window.location = "{{ url('/backend/dashboard') }}";
-                                    }, 1000);
-                                } else {
+                var id = $("#username").val();
+                var password = $("#password").val();
+
+                // AJAX request to login API
+                $.ajax({
+                    type: "GET",
+                    url: "{{ url('token') }}",
+                    data: "",
+                    xhrFields: {
+                        withCredentials: true
+                    }, // Menambahkan pengiriman cookie
+                    success: function(data) {
+                        if (data["STATUS"] == "SUCCESS") {
+                            var token = data["PAYLOAD"];
+                            $.ajax({
+                                type: "POST",
+                                url: "{{ url('backend/auth/login/') }}",
+                                data: {
+                                    "U_NAME": id,
+                                    "U_PASSWORD": password,
+                                    "_token": token,
+                                    flagCreateSession: true,
+                                    'admin': true
+                                },
+                                xhrFields: {
+                                    withCredentials: true
+                                },
+                                success: function(data) {
+                                    if (data["STATUS"] == "SUCCESS") {
+                                        clearInterval(interval);
+                                        $('#progress').css('width', '100%');
+                                        window.setTimeout(function() {
+                                            window.location =
+                                                "{{ url('/backend/dashboard') }}";
+                                        }, 1000);
+                                    } else {
+                                        clearInterval(interval);
+                                        $('#progress').css('width', '100%');
+                                        Swal.fire({
+                                            icon: 'error',
+                                            title: 'Login Failed',
+                                            text: data["MESSAGE"],
+                                        });
+                                    }
+                                },
+                                error: function(xhr, status, error) {
                                     clearInterval(interval);
                                     $('#progress').css('width', '100%');
                                     Swal.fire({
                                         icon: 'error',
-                                        title: 'Login Failed',
-                                        text: data["MESSAGE"],
+                                        title: 'Oops...',
+                                        text: 'Something went wrong, please try again.',
                                     });
                                 }
-                            },
-                            error : function(xhr, status, error) {
-                                clearInterval(interval);
-                                $('#progress').css('width', '100%');
-                                Swal.fire({
-                                    icon: 'error',
-                                    title: 'Oops...',
-                                    text: 'Something went wrong, please try again.',
-                                });
-                            }
-                        });
-                    } else {
+                            });
+                        } else {
+                            clearInterval(interval);
+                            $('#progress').css('width', '100%');
+                            Swal.fire({
+                                icon: 'error',
+                                title: 'Token Error',
+                                text: data["MESSAGE"],
+                            });
+                        }
+                    },
+                    error: function(xhr, status, error) {
                         clearInterval(interval);
                         $('#progress').css('width', '100%');
                         Swal.fire({
                             icon: 'error',
-                            title: 'Token Error',
-                            text: data["MESSAGE"],
+                            title: 'Network Error',
+                            text: 'Unable to reach the server.',
                         });
                     }
-                },
-                error : function(xhr, status, error) {
-                    clearInterval(interval);
-                    $('#progress').css('width', '100%');
-                    Swal.fire({
-                        icon: 'error',
-                        title: 'Network Error',
-                        text: 'Unable to reach the server.',
-                    });
-                }
-            });
+                });
 
+            });
         });
-    });
-</script>
+    </script>
 
 </body>
+
 </html>

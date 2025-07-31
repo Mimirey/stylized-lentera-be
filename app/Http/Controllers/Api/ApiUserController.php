@@ -26,7 +26,7 @@ class ApiUserController extends Controller
     public function getUserById(Request $request)
     {
         // Mendapatkan token dari header
-        $token = $request->header("Talentaku-token");
+        $token = $request->header("Lentera-token");
 
         // Validasi token, pastikan token ada
         if (!$token) {

@@ -40,7 +40,7 @@ class Helper
 
     public static function composeReply($status, $msg, $payload, $httpStatusCode = 200, $returnAsJson = true,) { //LARAVEL WAY
         $arrReply = array(
-            "SENDER" => "TALENTAKU",
+            "SENDER" => "LENTERA",
             "STATUS" => $status,
             "MESSAGE" => $msg,
             "PAYLOAD" => $payload

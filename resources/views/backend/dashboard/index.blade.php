@@ -3,7 +3,7 @@
 @section('content')
     <section class="py-4 bg-gray-50 flex-grow px-6">
         <div class="container">
-            <h1 class="text-4xl font-extrabold text-gray-900 text-center mb-6">Welcome to TALENTAKU</h1>
+            <h1 class="text-4xl font-extrabold text-gray-900 text-center mb-6">Welcome to LENTERA</h1>
             <p class="text-lg text-gray-600 text-center mb-8">Your platform for managing classrooms, students, and reports with ease.</p>
 
             <div class="row">

@@ -23,10 +23,10 @@ class AuthApiMiddleware
      */
     public function handle($request, Closure $next)
     {
-        //cek keberadaan login token di header dgn nama 'Talentaku-token'
-        if(null !== $request->header("Talentaku-token")) {
-            $loginToken = $request->header("Talentaku-token");
-            $headerToken = $request->header("Talentaku-token");
+        //cek keberadaan login token di header dgn nama 'Lentera-token'
+        if(null !== $request->header("Lentera-token")) {
+            $loginToken = $request->header("Lentera-token");
+            $headerToken = $request->header("Lentera-token");
         }
         //jika tidak ada, cek apakah ada parameter (GET/POST) dgn ``nama 'loginToken'
         elseif(null !== $request->{"loginToken"}) {

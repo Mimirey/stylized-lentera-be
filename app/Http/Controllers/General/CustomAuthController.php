@@ -118,7 +118,7 @@ class CustomAuthController extends Controller
     public function logout(Request $request)
     {
         // Check for API logout
-        $token = $request->header('TALENTA_TOKEN');
+        $token = $request->header('Lentera_TOKEN');
         if ($token) {
             DB::table('_users')
                 ->where('U_LOGIN_TOKEN', $token)
@@ -138,11 +138,11 @@ class CustomAuthController extends Controller
     }
 
     /**
-     * Middleware to validate the TALENTA_TOKEN for API requests.
+     * Middleware to validate the LENTERA_TOKEN for API requests.
      */
     public function validateApiToken(Request $request, \Closure $next)
     {
-        $token = $request->header('TALENTA_TOKEN');
+        $token = $request->header('Lentera_TOKEN');
 
         if (!$token) {
             return response()->json(['error' => 'Unauthorized'], 401);

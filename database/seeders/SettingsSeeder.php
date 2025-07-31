@@ -16,7 +16,7 @@ class SettingsSeeder extends Seeder
         _settings::insert([
             [
                 'SET_ID' => 'APP_NAME',
-                'SET_VALUE' => 'Talentaku',
+                'SET_VALUE' => 'Lentera',
                 'SET_VALUE_TEXT' => '-',
                 'SET_INFO' => 'nama aplikasi',
                 'SET_DISPLAY_FORM' => 'Y',

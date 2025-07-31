@@ -266,7 +266,7 @@
                 method: 'POST',
                 headers: {
                     'X-CSRF-TOKEN': '{{ csrf_token() }}',
-                    'Talentaku-Token': token
+                    'Lentera-Token': token
                 },
                 processData: false,
                 contentType: false,
