@@ -13,10 +13,3 @@ services:
         working_dir: /app
         ports:
             - 8002:8080
-        networks:
-            - lentera
-
-networks:
-    lentera:
-        name: lentera
-        external: true
