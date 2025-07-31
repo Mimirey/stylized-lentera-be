@@ -42,7 +42,7 @@ class ApiClassroomController
     {
         $validator = Validator::make($request->all(), [
             'CLSRM_NAME' => 'required|string|unique:t_classrooms,CLSRM_NAME|max:80',
-            'CLSRM_TYPE' => 'required|in:KB,SD',
+            'CLSRM_TYPE' => 'required|in:KB,SD,Terapi',
             'CLSRM_GRADE' => 'required|string|max:2',
             'CLSRM_DESCRIPTION' => 'nullable|string|max:255',
         ]);
@@ -65,7 +65,7 @@ class ApiClassroomController
     {
         $validator = Validator::make($request->all(), [
             'CLSRM_NAME' => 'sometimes|unique:t_classrooms,CLSRM_NAME|max:80',
-            'CLSRM_TYPE' => 'sometimes|in:KB,SD',
+            'CLSRM_TYPE' => 'sometimes|in:KB,SD,Terapi',
             'CLSRM_GRADE' => 'sometimes|string|max:2',
             'CLSRM_DESCRIPTION' => 'sometimes|string|max:255',
         ]);

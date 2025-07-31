@@ -43,13 +43,13 @@
                 <div class="table-responsive">
                     <table class="table table-bordered table-hover" id="dataTable">
                         <thead class="table-light">
-                        <tr>
-                            <th>Classroom Name</th>
-                            <th>Classroom Type</th>
-                            <th>Classroom Grade</th>
-                            <th>Description</th>
-                            <th>Action</th>
-                        </tr>
+                            <tr>
+                                <th>Classroom Name</th>
+                                <th>Classroom Type</th>
+                                <th>Classroom Grade</th>
+                                <th>Description</th>
+                                <th>Action</th>
+                            </tr>
                         </thead>
                         <tbody></tbody>
                     </table>
@@ -74,17 +74,34 @@
 
                         <!-- Classroom Name -->
                         <div class="mb-3">
-                            <label for="CLSRM_NAME" class="form-label">Classroom Name <svg width="8px" height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></label>
-                            <input type="text" id="CLSRM_NAME" name="CLSRM_NAME" class="form-control" placeholder="Enter classroom name" required>
+                            <label for="CLSRM_NAME" class="form-label">Classroom Name <svg width="8px" height="8px"
+                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d">
+                                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                    <g id="SVGRepo_iconCarrier">
+                                        <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </g>
+                                </svg></label>
+                            <input type="text" id="CLSRM_NAME" name="CLSRM_NAME" class="form-control"
+                                placeholder="Enter classroom name" required>
                         </div>
 
                         <!-- Classroom Type -->
-{{--                        <div class="mb-3">--}}
-{{--                            <label for="CLSRM_TYPE" class="form-label">Classroom Type</label>--}}
-{{--                            <input type="text" id="CLSRM_TYPE" name="CLSRM_TYPE" class="form-control" placeholder="Enter classroom type" required>--}}
-{{--                        </div>--}}
+                        {{--                        <div class="mb-3"> --}}
+                        {{--                            <label for="CLSRM_TYPE" class="form-label">Classroom Type</label> --}}
+                        {{--                            <input type="text" id="CLSRM_TYPE" name="CLSRM_TYPE" class="form-control" placeholder="Enter classroom type" required> --}}
+                        {{--                        </div> --}}
                         <div class="mb-3">
-                            <label for="CLSRM_TYPE" class="form-label">Classroom Type <svg width="8px" height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></label>
+                            <label for="CLSRM_TYPE" class="form-label">Classroom Type <svg width="8px" height="8px"
+                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d">
+                                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                    <g id="SVGRepo_iconCarrier">
+                                        <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </g>
+                                </svg></label>
                             <select id="CLSRM_TYPE" name="CLSRM_TYPE" class="form-control" required>
                                 <option value="" disabled selected>Select classroom type</option>
                                 <option value="KB">KB</option>
@@ -95,14 +112,33 @@
 
                         <!-- Classroom Grade -->
                         <div class="mb-3">
-                            <label for="CLSRM_GRADE" class="form-label">Classroom Grade <svg width="8px" height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></label>
-                            <input type="text" id="CLSRM_GRADE" name="CLSRM_GRADE" class="form-control" placeholder="Enter classroom grade" required>
+                            <label for="CLSRM_GRADE" class="form-label">Classroom Grade <svg width="8px" height="8px"
+                                    viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d">
+                                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                    <g id="SVGRepo_iconCarrier">
+                                        <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </g>
+                                </svg></label>
+                            <input type="text" id="CLSRM_GRADE" name="CLSRM_GRADE" class="form-control"
+                                placeholder="Enter classroom grade" required>
                         </div>
 
                         <!-- Description -->
                         <div class="mb-3">
-                            <label for="CLSRM_DESCRIPTION" class="form-label">Description <svg width="8px" height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></label>
-                            <textarea id="CLSRM_DESCRIPTION" name="CLSRM_DESCRIPTION" class="form-control" placeholder="Enter classroom description" required></textarea>
+                            <label for="CLSRM_DESCRIPTION" class="form-label">Description <svg width="8px"
+                                    height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                    stroke="#ff060d">
+                                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                    <g id="SVGRepo_iconCarrier">
+                                        <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </g>
+                                </svg></label>
+                            <textarea id="CLSRM_DESCRIPTION" name="CLSRM_DESCRIPTION" class="form-control"
+                                placeholder="Enter classroom description" required></textarea>
                         </div>
                     </div>
                     <div class="modal-footer">
@@ -128,13 +164,32 @@
 
                         <!-- Classroom Name -->
                         <div class="mb-3">
-                            <label for="EDIT_CLSRM_NAME" class="form-label">Classroom Name <svg width="8px" height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></label>
-                            <input type="text" id="EDIT_CLSRM_NAME" name="CLSRM_NAME" class="form-control" placeholder="Enter classroom name" required>
+                            <label for="EDIT_CLSRM_NAME" class="form-label">Classroom Name <svg width="8px"
+                                    height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                    stroke="#ff060d">
+                                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                    <g id="SVGRepo_iconCarrier">
+                                        <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </g>
+                                </svg></label>
+                            <input type="text" id="EDIT_CLSRM_NAME" name="CLSRM_NAME" class="form-control"
+                                placeholder="Enter classroom name" required>
                         </div>
 
                         <!-- Classroom Type -->
                         <div class="mb-3">
-                            <label for="EDIT_CLSRM_TYPE" class="form-label">Classroom Type <svg width="8px" height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></label>
+                            <label for="EDIT_CLSRM_TYPE" class="form-label">Classroom Type <svg width="8px"
+                                    height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                    stroke="#ff060d">
+                                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                    <g id="SVGRepo_iconCarrier">
+                                        <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </g>
+                                </svg></label>
                             <select id="EDIT_CLSRM_TYPE" name="CLSRM_TYPE" class="form-control" required>
                                 <option value="" disabled selected>Select classroom type</option>
                                 <option value="KB">KB</option>
@@ -145,14 +200,34 @@
 
                         <!-- Classroom Grade -->
                         <div class="mb-3">
-                            <label for="EDIT_CLSRM_GRADE" class="form-label">Classroom Grade <svg width="8px" height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></label>
-                            <input type="text" id="EDIT_CLSRM_GRADE" name="CLSRM_GRADE" class="form-control" placeholder="Enter classroom grade" required>
+                            <label for="EDIT_CLSRM_GRADE" class="form-label">Classroom Grade <svg width="8px"
+                                    height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                    stroke="#ff060d">
+                                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                    <g id="SVGRepo_iconCarrier">
+                                        <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </g>
+                                </svg></label>
+                            <input type="text" id="EDIT_CLSRM_GRADE" name="CLSRM_GRADE" class="form-control"
+                                placeholder="Enter classroom grade" required>
                         </div>
 
                         <!-- Description -->
                         <div class="mb-3">
-                            <label for="EDIT_CLSRM_DESCRIPTION" class="form-label">Description <svg width="8px" height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" stroke="#ff060d"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path> </g></svg></label>
-                            <textarea id="EDIT_CLSRM_DESCRIPTION" name="CLSRM_DESCRIPTION" class="form-control" placeholder="Enter classroom description" required></textarea>
+                            <label for="EDIT_CLSRM_DESCRIPTION" class="form-label">Description <svg width="8px"
+                                    height="8px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
+                                    stroke="#ff060d">
+                                    <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                                    <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                                    <g id="SVGRepo_iconCarrier">
+                                        <path d="M12 4V20M19 7L5 17M5 7L19 17" stroke="#ff0000" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"></path>
+                                    </g>
+                                </svg></label>
+                            <textarea id="EDIT_CLSRM_DESCRIPTION" name="CLSRM_DESCRIPTION" class="form-control"
+                                placeholder="Enter classroom description" required></textarea>
                         </div>
                     </div>
                     <div class="modal-footer">
@@ -165,13 +240,15 @@
     </div>
 
     <script type="text/javascript">
-        var token = '{{$token}}';
+        var token = '{{ $token }}';
         document.getElementById('CLSRM_DESCRIPTION').value = '-';
         document.addEventListener('DOMContentLoaded', () => {
             $('#dataTable').DataTable({
                 processing: true,
                 serverSide: true,
-                aaSorting: [[ 0, 'asc']],
+                aaSorting: [
+                    [0, 'asc']
+                ],
                 iDisplayLength: 50,
                 bLengthChange: true,
                 bFilter: true,
@@ -182,12 +259,21 @@
                     url: "{{ url('backend/classroom/datatables') }}",
                     type: "POST",
                 },
-                columns: [
-                    { data: "CLASSROOM_NAME" },
-                    { data: "CLSRM_TYPE" },
-                    { data: "CLSRM_GRADE" },
-                    { data: "CLSRM_DESCRIPTION" },
-                    { data: "Action" }
+                columns: [{
+                        data: "CLASSROOM_NAME"
+                    },
+                    {
+                        data: "CLSRM_TYPE"
+                    },
+                    {
+                        data: "CLSRM_GRADE"
+                    },
+                    {
+                        data: "CLSRM_DESCRIPTION"
+                    },
+                    {
+                        data: "Action"
+                    }
                 ],
                 dom: '<"datatable-header"lf>t<"datatable-footer"ip>',
                 responsive: true,
@@ -290,6 +376,5 @@
                 }
             });
         }
-
     </script>
 @endsection

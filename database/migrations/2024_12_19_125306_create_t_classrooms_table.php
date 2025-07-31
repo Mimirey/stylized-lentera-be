@@ -15,6 +15,7 @@ return new class extends Migration
         Schema::create('t_classrooms', function (Blueprint $table) {
             $table->bigIncrements('CLSRM_ID')->autoIncrement();
             $table->string('CLSRM_NAME');
+            // KB, SD, Terapi
             $table->string('CLSRM_TYPE')->default('SD');
             $table->string('CLSRM_GRADE')->nullable()->default('-');
             $table->text('CLSRM_DESCRIPTION')->nullable()->default('-');
